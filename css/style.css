@@ -1,0 +1,33 @@
+body{
+font-family:arial;
+background:#f2f2f2;
+}
+
+.container{
+width:80%;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:40px;
+border-radius:10px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.card{
+border:1px solid #ddd;
+padding:15px;
+margin:10px 0;
+}

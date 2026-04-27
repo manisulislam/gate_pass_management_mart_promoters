@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Panel</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb);
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#facc15;
+}
+
+/* Main Section */
+.main{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+}
+
+.container{
+    width:100%;
+    max-width:650px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+    font-size:34px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    margin-top:15px;
+    font-weight:bold;
+    color:#374151;
+}
+
+input,select{
+    width:100%;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:16px;
+}
+
+input:focus,select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.info-box{
+    background:#eff6ff;
+    padding:15px;
+    margin-top:20px;
+    border-left:5px solid #2563eb;
+    border-radius:8px;
+    color:#1e40af;
+}
+
+.footer{
+    text-align:center;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+    font-size:14px;
+}
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-links a{
+    margin:0 10px;
+}
+
+.container{
+    padding:25px;
+}
+
+.container h2{
+    font-size:28px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">GatePass Pro</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="employee.html">Employee</a>
+        <a href="security.html">Security</a>
+        <a href="report.html">Reports</a>
+    </div>
+</div>
+
+<!-- Main Form -->
+<div class="main">
+
+<div class="container">
+
+<h2>Create Gate Pass</h2>
+
+<label>Employee Name</label>
+<input type="text" id="name" placeholder="Enter Employee Name">
+
+<label>Select Purpose</label>
+<select id="purpose">
+<option>Tea Break</option>
+<option>Namaz</option>
+<option>Lunch</option>
+<option>Emergency</option>
+</select>
+
+<label>Emergency Minutes</label>
+<input type="number" id="customTime" placeholder="Only for Emergency">
+
+<button onclick="createPass()">Submit Gate Pass</button>
+
+<div class="info-box">
+Tea Break = 15 Minutes <br>
+Namaz = 20 Minutes <br>
+Lunch = 45 Minutes <br>
+Emergency = Custom Time
+</div>
+
+<div id="show"></div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 Gate Pass Management System | Employee Panel
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
